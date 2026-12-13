@@ -5,11 +5,12 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Calorie counter</title>
    <link href="./src/output.css" rel="stylesheet">
+    <script src="script.js" defer></script>
 </head>
 <body>
     <main>
         <header>
-            <h1 class="text-2xl flex text-center">Calorie Counter</h1>
+            <h1 class="text-2xl flex text-center justify-center">Calorie Counter</h1>
             <p> track your calorie consumption</p>
         </header>
      
@@ -31,8 +32,10 @@
                 </div>
 
                 <div>
+                    <!--label for food calories-->
                     <label for="food-calories">Calories (kcal)</label>
-                    <input
+                    <!--input field for number -->
+                    <input 
                         type="number"
                         id="food-calories"
                         name="foodCalories"
@@ -42,12 +45,12 @@
                     >
                 </div>
 
-                <button type="submit">Add Food</button>
+                <button type="submit" id="add-btn">Add Food</button>
 
             </form>
         </section>
 
-        <!-- calorie summary -->
+        <!-- calorie -->
         <section>
             <h2>Total Calories</h2>
 
