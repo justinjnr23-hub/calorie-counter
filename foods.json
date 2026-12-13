@@ -1,0 +1,31 @@
+
+[
+    {
+        "name": "Rice",
+        "calories": 200
+    },
+    {
+        "name": "Banana",
+        "calories": 105
+    },
+    {
+        "name": "Chicken",
+        "calories": 250
+    },
+    {
+        "name": "Egg",
+        "calories": 78
+    },
+    {
+        "name": "Apple",
+        "calories": 95
+    },
+    {
+        "name": "Potato",
+        "calories": 130
+    },
+    {
+        "name": "Bread",
+        "calories": 80
+    }
+]
