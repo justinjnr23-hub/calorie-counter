@@ -44,3 +44,16 @@ function loadFoods() {
         foods = [];
     }
 }
+// add function save records for food
+function saveFoods() {
+    localStorage.setItem(STORAGE_KEY, JSON.stringify(foods));
+}
+// calculate total calories
+function calculateTotal() {
+    const total = foods.reduce((sum, food) => {
+        return sum + food.calories;
+    }, 0);
+
+    totalCalorieDisplay.textContent = `${total} kcal`;
+}
+
