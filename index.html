@@ -7,33 +7,34 @@
    <link href="./src/output.css" rel="stylesheet">
     <script src="script.js" defer></script>
 </head>
-<body>
-    <main>
+<body class="min-h-screen  text-slate-100 bg-slate-950">
+    <main class="max-w-2xl mx-auto px-5 py-12">
         <header>
-            <h1 class="text-2xl flex text-center justify-center">Calorie Counter</h1>
-            <p> track your calorie consumption</p>
+            <h1 class="text-3xl font-bold text-center mb-2">Calorie Counter</h1>
+            <p class="text-sm font-semibold  mb-2 text-center text-slate-400"> Track your calorie consumption</p>
         </header>
      
 
-      <section>
-            <h2>Add Food</h2>
+      <section class="bg-slate-900 rounded-xl shadow-sm border border-slate-800 p-6 mb-6">
+            <h2 class="text-xl font-semibold mb-6 text-white">Add Food</h2>
 
-            <form id="food-form">
+            <form id="food-form" class="space-y-5">
 
-                <div>
-                    <label for="food-name">Food Name</label>
+                <div class="flex flex-col gap-2">
+                    <label for="food-name" class="text-sm font-medium">Food Name</label>
                     <input
                         type="text"
                         id="food-name"
                         name="foodName"
                         placeholder="e.g. Rice"
-                        required
+                        required 
+                        class="w-full bg-slate-800 text-white placeholder-slate-400 border border-slate-300 rounded-lg px-4 py-3 outline-none focus:ring-2 focus:ring-green-500 focus:border-green-500 "
                     >
                 </div>
 
-                <div>
+                <div class="flex flex-col gap-2">
                     <!--label for food calories-->
-                    <label for="food-calories">Calories (kcal)</label>
+                    <label for="food-calories" class="text-sm font-medium ">Calories (kcal)</label>
                     <!--input field for number -->
                     <input 
                         type="number"
@@ -42,31 +43,32 @@
                         placeholder="e.g. 200"
                         min="1"
                         required
+                        class="w-full bg-slate-800 text-white placeholder-slate-400 border border-slate-700 rounded-lg px-4 py-3 outline-none focus:ring-2 focus:ring-green-500 focus:border-green-500"
                     >
                 </div>
 
-                <button type="submit" id="add-btn">Add Food</button>
+                <button type="submit" id="add-btn" class="w-full bg-green-600 text-white font-semibold py-3 rounded-lg hover:bg-green-700 transition duration-200">Add Food</button>
 
             </form>
         </section>
 
         <!-- calorie -->
-        <section>
-            <h2>Total Calories</h2>
+        <section class="bg-green-800 text-white rounded-2xl p-6 mb-6 shadow-sm">
+            <h2 class="text-sm font-medium text-green-100">Total Calories</h2>
 
-            <p id="total-calories">0 kcal</p>
+            <p id="total-calories" class="text-4xl font-bold mt-3">0 kcal</p>
         </section>
 
         <!-- Food records -->
-        <section>
-            <h2>Today's Food</h2>
+        <section class="bg-slate-900 rounded-xl shadow-sm border border-slate-800 p-6 mb-6">
+            <h2 class="text-xl font-semibold">Today's Food</h2>
 
-            <ul id="food-list">
+            <ul id="food-list" class="space-y-3 mt-4">
                 <!-- Food items will be displayed here -->
             </ul>
              <!--reset button-->
-            <button type="button" id="reset-btn">
-                Reset Calorie 
+            <button type="button" id="reset-btn" class="mt-6 w-full border border-red-900 text-red-400 font-medium py-3  rounded-lg hover:bg-red-950 transition duration-200">
+                Reset Your Calorie 
             </button>
 
        </section>
